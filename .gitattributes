@@ -1,0 +1,8 @@
+# Keep LF line endings in the repository for all source files,
+# so norminette on the 42 lab machines never sees CRLF.
+*.c    text eol=lf
+*.h    text eol=lf
+*.sh   text eol=lf
+Makefile text eol=lf
+*.md   text eol=lf
+en.subject.pdf binary
